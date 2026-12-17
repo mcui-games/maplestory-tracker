@@ -1,26 +1,531 @@
 {
-  "character": {
-    "name": "Night Walker",
-    "job": "Night Walker",
-    "world": "Heroic",
-    "level": 270,
-    "expPercent": null,
-    "combatPower": 40000000,
-    "legionLevel": null,
-    "asOf": null
+ "character": {
+  "name": "Noctyra",
+  "job": "Night Walker",
+  "world": "Heroic",
+  "level": 270,
+  "expPercent": null,
+  "combatPower": 37044157,
+  "legionLevel": 8815,
+  "asOf": "2026-12-17"
+ },
+ "bosses": [
+  {
+   "id": "lotus-normal",
+   "name": "Lotus",
+   "difficulty": "Normal",
+   "mesos": null,
+   "status": "clearing"
   },
-  "bosses": [
-    { "id": "lotus-normal", "name": "Lotus", "difficulty": "Normal", "mesos": null, "status": "clearing" },
-    { "id": "will", "name": "Will", "difficulty": "", "mesos": null, "status": "next", "note": "Couldn't clear it last time" }
+  {
+   "id": "will",
+   "name": "Will",
+   "difficulty": "",
+   "mesos": null,
+   "status": "next",
+   "note": "Couldn't clear it last time"
+  }
+ ],
+ "weeks": [
+  {
+   "week": "2026-12-17",
+   "bank": 8005529378,
+   "income": null,
+   "spent": null,
+   "level": 270,
+   "combatPower": 37044157,
+   "note": "First check-in: 7.90B in storage + 100.8M on hand"
+  }
+ ],
+ "drops": [],
+ "goals": [
+  {
+   "id": "lotus-weekly",
+   "title": "Clear Normal Lotus every week again",
+   "group": "now"
+  },
+  {
+   "id": "clear-will",
+   "title": "Clear Will",
+   "group": "next"
+  },
+  {
+   "id": "first-pitched",
+   "title": "First pitched boss item",
+   "group": "later"
+  }
+ ],
+ "notes": [
+  {
+   "date": "2026-12-17",
+   "text": "Coming back after about a year away. One main, weekly bossing, no mules."
+  }
+ ],
+ "sheet": [
+  [
+   "HP",
+   "49,550"
   ],
-  "weeks": [],
-  "drops": [],
-  "goals": [
-    { "id": "lotus-weekly", "title": "Clear Normal Lotus every week again", "group": "now" },
-    { "id": "clear-will", "title": "Clear Will", "group": "next" },
-    { "id": "first-pitched", "title": "First pitched boss item", "group": "later" }
+  [
+   "MP",
+   "26,424"
   ],
-  "notes": [
-    { "date": "2026-12-17", "text": "Coming back after about a year away. One main, weekly bossing, no mules." }
+  [
+   "STR",
+   "3,941"
+  ],
+  [
+   "DEX",
+   "5,411"
+  ],
+  [
+   "INT",
+   "3,469"
+  ],
+  [
+   "LUK",
+   "37,844"
+  ],
+  [
+   "Damage range",
+   "27,091,070"
+  ],
+  [
+   "Damage",
+   "74.00%"
+  ],
+  [
+   "Final damage",
+   "124.11%"
+  ],
+  [
+   "Boss damage",
+   "270.00%"
+  ],
+  [
+   "Ignore defense",
+   "89.56%"
+  ],
+  [
+   "Normal enemy damage",
+   "0.00%"
+  ],
+  [
+   "Attack power",
+   "2,532"
+  ],
+  [
+   "Critical rate",
+   "78%"
+  ],
+  [
+   "Magic ATT",
+   "1,272"
+  ],
+  [
+   "Critical damage",
+   "87.00%"
+  ],
+  [
+   "Cooldown reduction",
+   "2 sec / 5%"
+  ],
+  [
+   "Buff duration",
+   "45%"
+  ],
+  [
+   "Cooldown not applied",
+   "0.00%"
+  ],
+  [
+   "Ignore elemental resistance",
+   "0.50%"
+  ],
+  [
+   "Additional status damage",
+   "13.00%"
+  ],
+  [
+   "Summons duration increase",
+   "10%"
+  ],
+  [
+   "Mesos obtained",
+   "644%"
+  ],
+  [
+   "Item drop rate",
+   "0%"
+  ],
+  [
+   "Additional EXP obtained",
+   "44.00%"
+  ],
+  [
+   "Star Force",
+   "325"
+  ],
+  [
+   "Arcane power",
+   "1,320"
+  ],
+  [
+   "Sacred power",
+   "130"
+  ],
+  [
+   "Mu Lung Dojo",
+   "40F"
   ]
+ ],
+ "symbols": {
+  "arcane": [
+   {
+    "name": "Vanishing Journey",
+    "level": 20
+   },
+   {
+    "name": "Chu Chu Island",
+    "level": 20
+   },
+   {
+    "name": "Lachelein",
+    "level": 20
+   },
+   {
+    "name": "Arcana",
+    "level": 20
+   },
+   {
+    "name": "Morass",
+    "level": 20
+   },
+   {
+    "name": "Esfera",
+    "level": 20
+   }
+  ],
+  "sacred": [
+   {
+    "name": "Cernium",
+    "level": 7
+   },
+   {
+    "name": "Hotel Arcus",
+    "level": 5
+   },
+   {
+    "name": "Odium",
+    "level": 1
+   }
+  ]
+ },
+ "legion": {
+  "rank": "Legendary Legion II",
+  "level": 8815,
+  "raidPower": 451856542,
+  "artifactLevel": 29,
+  "coins": 9828,
+  "assigned": 37,
+  "slots": 44,
+  "board": [
+   {
+    "stat": "Attack Power",
+    "value": "+15",
+    "points": 15,
+    "max": 15
+   },
+   {
+    "stat": "Critical Damage",
+    "value": "20.00%",
+    "points": 40,
+    "max": 40
+   },
+   {
+    "stat": "Boss Damage",
+    "value": "40%",
+    "points": 40,
+    "max": 40
+   },
+   {
+    "stat": "Ignore Defense",
+    "value": "40%",
+    "points": 40,
+    "max": 40
+   },
+   {
+    "stat": "EXP Obtained",
+    "value": "4.0%",
+    "points": 16,
+    "max": 40
+   }
+  ],
+  "members": [
+   {
+    "job": "Night Walker",
+    "level": 270,
+    "name": "Noctyra",
+    "grade": "SSS"
+   },
+   {
+    "job": "Shade",
+    "level": 260,
+    "name": "Koküshibø",
+    "grade": "SSS"
+   },
+   {
+    "job": "Wind Archer",
+    "level": 260,
+    "name": "Airtyra",
+    "grade": "SSS"
+   },
+   {
+    "job": "Shadower",
+    "level": 220,
+    "name": "Shïsüï",
+    "grade": "SS"
+   },
+   {
+    "job": "Demon Slayer",
+    "level": 220,
+    "name": "Tenebral",
+    "grade": "SS"
+   },
+   {
+    "job": "Angelic Buster",
+    "level": 220,
+    "name": "Tsunådë",
+    "grade": "SS"
+   },
+   {
+    "job": "Marksman",
+    "level": 220,
+    "name": "Voltyeria",
+    "grade": "SS"
+   },
+   {
+    "job": "Lynn",
+    "level": 220,
+    "name": "Galaralynn",
+    "grade": "SS"
+   },
+   {
+    "job": "Buccaneer",
+    "level": 220,
+    "name": "Serpenor",
+    "grade": "SS"
+   },
+   {
+    "job": "Dark Knight",
+    "level": 220,
+    "name": "Dràkén",
+    "grade": "SS"
+   },
+   {
+    "job": "Blade Master",
+    "level": 215,
+    "name": "Itàchì",
+    "grade": "SS"
+   },
+   {
+    "job": "Dawn Warrior",
+    "level": 210,
+    "name": "Soltyra",
+    "grade": "SS"
+   },
+   {
+    "job": "Demon Avenger",
+    "level": 210,
+    "name": "MSway",
+    "grade": "SS"
+   },
+   {
+    "job": "Aran",
+    "level": 210,
+    "name": "Mönonöke",
+    "grade": "SS"
+   },
+   {
+    "job": "Ark",
+    "level": 210,
+    "name": "Wagnan",
+    "grade": "SS"
+   },
+   {
+    "job": "Evan",
+    "level": 210,
+    "name": "Aethervan",
+    "grade": "SS"
+   },
+   {
+    "job": "Luminous",
+    "level": 210,
+    "name": "Lumintero",
+    "grade": "SS"
+   },
+   {
+    "job": "Mercedes",
+    "level": 210,
+    "name": "Mercyraen",
+    "grade": "SS"
+   },
+   {
+    "job": "Sia Astelle",
+    "level": 200,
+    "name": "Steylla",
+    "grade": "SS"
+   },
+   {
+    "job": "Kaiser",
+    "level": 200,
+    "name": "Ignëél",
+    "grade": "SS"
+   },
+   {
+    "job": "Zero",
+    "level": 200,
+    "name": "Gïlgåmësh",
+    "grade": "SS"
+   },
+   {
+    "job": "Corsair",
+    "level": 200,
+    "name": "Søgêking",
+    "grade": "SS"
+   },
+   {
+    "job": "Pathfinder",
+    "level": 200,
+    "name": "Kïkyo",
+    "grade": "SS"
+   },
+   {
+    "job": "Adele",
+    "level": 200,
+    "name": "Shinøbû",
+    "grade": "SS"
+   },
+   {
+    "job": "Bow Master",
+    "level": 200,
+    "name": "Tigrevørn",
+    "grade": "SS"
+   },
+   {
+    "job": "Paladin",
+    "level": 200,
+    "name": "Escahør",
+    "grade": "SS"
+   },
+   {
+    "job": "Xenon",
+    "level": 200,
+    "name": "Xenoboreno",
+    "grade": "SS"
+   },
+   {
+    "job": "Khali",
+    "level": 200,
+    "name": "Khalyche",
+    "grade": "SS"
+   },
+   {
+    "job": "Mechanic",
+    "level": 200,
+    "name": "GölåMöscå",
+    "grade": "SS"
+   },
+   {
+    "job": "Kain",
+    "level": 200,
+    "name": "KSway",
+    "grade": "SS"
+   },
+   {
+    "job": "Cadena",
+    "level": 200,
+    "name": "Narukø",
+    "grade": "SS"
+   },
+   {
+    "job": "Hoyoung",
+    "level": 200,
+    "name": "Nebuyoung",
+    "grade": "SS"
+   },
+   {
+    "job": "Hero",
+    "level": 200,
+    "name": "Lancelis",
+    "grade": "SS"
+   },
+   {
+    "job": "Phantom",
+    "level": 200,
+    "name": "Phantemin..",
+    "grade": "SS"
+   },
+   {
+    "job": "Mihile",
+    "level": 200,
+    "name": "Luciån",
+    "grade": "SS"
+   },
+   {
+    "job": "Shade",
+    "level": 200,
+    "name": "Küshinä",
+    "grade": "SS"
+   },
+   {
+    "job": "Thunder Breaker",
+    "level": 200,
+    "name": "Råikåge",
+    "grade": "SS"
+   },
+   {
+    "job": "Wild Hunter",
+    "level": 200,
+    "name": "Sångø",
+    "grade": "SS"
+   },
+   {
+    "job": "Cannon Master",
+    "level": 200,
+    "name": "Hinåwå",
+    "grade": "SS"
+   },
+   {
+    "job": "Lara",
+    "level": 200,
+    "name": "Ceylara",
+    "grade": "SS"
+   },
+   {
+    "job": "Hayato",
+    "level": 200,
+    "name": "Battousåi",
+    "grade": "SS"
+   },
+   {
+    "job": "Blaster",
+    "level": 200,
+    "name": "Weylen",
+    "grade": "SS"
+   },
+   {
+    "job": "Kinesis",
+    "level": 200,
+    "name": "Gravorion",
+    "grade": "SS"
+   },
+   {
+    "job": "Kanna",
+    "level": 200,
+    "name": "Aetherenna",
+    "grade": "SS"
+   }
+  ]
+ }
 }
