@@ -27,7 +27,30 @@ export interface Boss {
   /** Mesos per clear; null until entered. */
   mesos: number | null;
   status: BossStatus;
+  /** Which roster character clears it (empty = not assigned). */
+  char: string;
   note?: string;
+}
+
+export interface RosterChar { name: string; job: string; level: number | null; role: string }
+
+export interface CrystalRules {
+  /** Weekly crystals each character can sell. */
+  perCharacter: number;
+  /** Weekly crystals across the account/world; null until confirmed in game. */
+  weeklyCap: number | null;
+  note?: string;
+}
+
+export interface SheetRow { label: string; value: string }
+export interface Symbol { name: string; level: number }
+export interface Symbols { arcane: Symbol[]; sacred: Symbol[] }
+
+export interface LegionBoardRow { stat: string; value: string; points: number; max: number }
+export interface LegionMember { job: string; level: number; name: string; grade: string }
+export interface Legion {
+  rank: string; level: number | null; raidPower: number | null; artifactLevel: number | null; coins: number | null;
+  assigned: number | null; slots: number | null; board: LegionBoardRow[]; members: LegionMember[];
 }
 
 /** One weekly check-in, taken after the Thursday boss reset. */
@@ -66,6 +89,11 @@ export interface Note {
 
 export interface Tracker {
   character: Character;
+  roster: RosterChar[];
+  crystals: CrystalRules;
+  sheet: SheetRow[];
+  symbols: Symbols;
+  legion: Legion | null;
   bosses: Boss[];
   weeks: Week[];
   drops: Drop[];

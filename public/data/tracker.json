@@ -11,19 +11,332 @@
  },
  "bosses": [
   {
-   "id": "lotus-normal",
-   "name": "Lotus",
-   "difficulty": "Normal",
-   "mesos": null,
-   "status": "clearing"
+   "id": "noc-chaos-zakum",
+   "name": "Zakum",
+   "difficulty": "Chaos",
+   "mesos": 81000000,
+   "status": "clearing",
+   "char": "Noctyra"
   },
   {
-   "id": "will",
+   "id": "noc-chaos-crimson-queen",
+   "name": "Crimson Queen",
+   "difficulty": "Chaos",
+   "mesos": 81000000,
+   "status": "clearing",
+   "char": "Noctyra"
+  },
+  {
+   "id": "noc-chaos-pierre",
+   "name": "Pierre",
+   "difficulty": "Chaos",
+   "mesos": 81000000,
+   "status": "clearing",
+   "char": "Noctyra"
+  },
+  {
+   "id": "noc-chaos-von-bon",
+   "name": "Von Bon",
+   "difficulty": "Chaos",
+   "mesos": 81000000,
+   "status": "clearing",
+   "char": "Noctyra"
+  },
+  {
+   "id": "noc-normal-princess-no",
+   "name": "Princess No",
+   "difficulty": "Normal",
+   "mesos": 81000000,
+   "status": "clearing",
+   "char": "Noctyra"
+  },
+  {
+   "id": "noc-hard-magnus",
+   "name": "Magnus",
+   "difficulty": "Hard",
+   "mesos": 95062500,
+   "status": "clearing",
+   "char": "Noctyra"
+  },
+  {
+   "id": "noc-chaos-vellum",
+   "name": "Vellum",
+   "difficulty": "Chaos",
+   "mesos": 105062500,
+   "status": "clearing",
+   "char": "Noctyra"
+  },
+  {
+   "id": "noc-chaos-papulatus",
+   "name": "Papulatus",
+   "difficulty": "Chaos",
+   "mesos": 132250000,
+   "status": "clearing",
+   "char": "Noctyra"
+  },
+  {
+   "id": "noc-normal-akechi-mitsuhide",
+   "name": "Akechi Mitsuhide",
+   "difficulty": "Normal",
+   "mesos": 144000000,
+   "status": "clearing",
+   "char": "Noctyra"
+  },
+  {
+   "id": "noc-normal-lotus",
+   "name": "Lotus",
+   "difficulty": "Normal",
+   "mesos": 162562500,
+   "status": "clearing",
+   "char": "Noctyra"
+  },
+  {
+   "id": "noc-normal-damien",
+   "name": "Damien",
+   "difficulty": "Normal",
+   "mesos": 169000000,
+   "status": "clearing",
+   "char": "Noctyra"
+  },
+  {
+   "id": "noc-normal-guardian-angel-slime",
+   "name": "Guardian Angel Slime",
+   "difficulty": "Normal",
+   "mesos": 231673500,
+   "status": "clearing",
+   "char": "Noctyra"
+  },
+  {
+   "id": "noc-easy-will",
    "name": "Will",
-   "difficulty": "",
-   "mesos": null,
+   "difficulty": "Easy",
+   "mesos": 246744750,
+   "status": "clearing",
+   "char": "Noctyra"
+  },
+  {
+   "id": "noc-normal-lucid",
+   "name": "Lucid",
+   "difficulty": "Normal",
+   "mesos": 253828125,
+   "status": "clearing",
+   "char": "Noctyra"
+  },
+  {
+   "id": "noc-normal-will",
+   "name": "Will",
+   "difficulty": "Normal",
+   "mesos": 279075000,
    "status": "next",
-   "note": "Couldn't clear it last time"
+   "char": "Noctyra"
+  },
+  {
+   "id": "noc-normal-gloom",
+   "name": "Gloom",
+   "difficulty": "Normal",
+   "mesos": 297675000,
+   "status": "next",
+   "char": "Noctyra"
+  },
+  {
+   "id": "noc-hard-damien",
+   "name": "Damien",
+   "difficulty": "Hard",
+   "mesos": 421875000,
+   "status": "next",
+   "char": "Noctyra"
+  },
+  {
+   "id": "noc-hard-lotus",
+   "name": "Lotus",
+   "difficulty": "Hard",
+   "mesos": 444675000,
+   "status": "next",
+   "char": "Noctyra"
+  },
+  {
+   "id": "noc-normal-darknell",
+   "name": "Darknell",
+   "difficulty": "Normal",
+   "mesos": 316875000,
+   "status": "later",
+   "char": "Noctyra"
+  },
+  {
+   "id": "noc-hard-lucid",
+   "name": "Lucid",
+   "difficulty": "Hard",
+   "mesos": 504000000,
+   "status": "later",
+   "char": "Noctyra"
+  },
+  {
+   "id": "noc-normal-verus-hilla",
+   "name": "Verus Hilla",
+   "difficulty": "Normal",
+   "mesos": 581880000,
+   "status": "later",
+   "char": "Noctyra"
+  },
+  {
+   "id": "noc-hard-will",
+   "name": "Will",
+   "difficulty": "Hard",
+   "mesos": 621810000,
+   "status": "later",
+   "char": "Noctyra"
+  },
+  {
+   "id": "noc-normal-chosen-seren",
+   "name": "Chosen Seren",
+   "difficulty": "Normal",
+   "mesos": 889021875,
+   "status": "later",
+   "char": "Noctyra"
+  },
+  {
+   "id": "air-chaos-zakum",
+   "name": "Zakum",
+   "difficulty": "Chaos",
+   "mesos": 81000000,
+   "status": "clearing",
+   "char": "Airtyra"
+  },
+  {
+   "id": "air-chaos-crimson-queen",
+   "name": "Crimson Queen",
+   "difficulty": "Chaos",
+   "mesos": 81000000,
+   "status": "clearing",
+   "char": "Airtyra"
+  },
+  {
+   "id": "air-chaos-pierre",
+   "name": "Pierre",
+   "difficulty": "Chaos",
+   "mesos": 81000000,
+   "status": "clearing",
+   "char": "Airtyra"
+  },
+  {
+   "id": "air-chaos-von-bon",
+   "name": "Von Bon",
+   "difficulty": "Chaos",
+   "mesos": 81000000,
+   "status": "clearing",
+   "char": "Airtyra"
+  },
+  {
+   "id": "air-normal-princess-no",
+   "name": "Princess No",
+   "difficulty": "Normal",
+   "mesos": 81000000,
+   "status": "clearing",
+   "char": "Airtyra"
+  },
+  {
+   "id": "air-hard-magnus",
+   "name": "Magnus",
+   "difficulty": "Hard",
+   "mesos": 95062500,
+   "status": "clearing",
+   "char": "Airtyra"
+  },
+  {
+   "id": "air-chaos-vellum",
+   "name": "Vellum",
+   "difficulty": "Chaos",
+   "mesos": 105062500,
+   "status": "clearing",
+   "char": "Airtyra"
+  },
+  {
+   "id": "air-chaos-papulatus",
+   "name": "Papulatus",
+   "difficulty": "Chaos",
+   "mesos": 132250000,
+   "status": "clearing",
+   "char": "Airtyra"
+  },
+  {
+   "id": "air-normal-akechi-mitsuhide",
+   "name": "Akechi Mitsuhide",
+   "difficulty": "Normal",
+   "mesos": 144000000,
+   "status": "clearing",
+   "char": "Airtyra"
+  },
+  {
+   "id": "air-normal-lotus",
+   "name": "Lotus",
+   "difficulty": "Normal",
+   "mesos": 162562500,
+   "status": "clearing",
+   "char": "Airtyra"
+  },
+  {
+   "id": "air-normal-damien",
+   "name": "Damien",
+   "difficulty": "Normal",
+   "mesos": 169000000,
+   "status": "clearing",
+   "char": "Airtyra"
+  },
+  {
+   "id": "kok-chaos-zakum",
+   "name": "Zakum",
+   "difficulty": "Chaos",
+   "mesos": 81000000,
+   "status": "clearing",
+   "char": "Koküshibø"
+  },
+  {
+   "id": "kok-chaos-crimson-queen",
+   "name": "Crimson Queen",
+   "difficulty": "Chaos",
+   "mesos": 81000000,
+   "status": "clearing",
+   "char": "Koküshibø"
+  },
+  {
+   "id": "kok-chaos-pierre",
+   "name": "Pierre",
+   "difficulty": "Chaos",
+   "mesos": 81000000,
+   "status": "clearing",
+   "char": "Koküshibø"
+  },
+  {
+   "id": "kok-chaos-von-bon",
+   "name": "Von Bon",
+   "difficulty": "Chaos",
+   "mesos": 81000000,
+   "status": "clearing",
+   "char": "Koküshibø"
+  },
+  {
+   "id": "kok-normal-princess-no",
+   "name": "Princess No",
+   "difficulty": "Normal",
+   "mesos": 81000000,
+   "status": "clearing",
+   "char": "Koküshibø"
+  },
+  {
+   "id": "kok-hard-magnus",
+   "name": "Magnus",
+   "difficulty": "Hard",
+   "mesos": 95062500,
+   "status": "clearing",
+   "char": "Koküshibø"
+  },
+  {
+   "id": "kok-chaos-vellum",
+   "name": "Vellum",
+   "difficulty": "Chaos",
+   "mesos": 105062500,
+   "status": "clearing",
+   "char": "Koküshibø"
   }
  ],
  "weeks": [
@@ -40,13 +353,23 @@
  "drops": [],
  "goals": [
   {
-   "id": "lotus-weekly",
-   "title": "Clear Normal Lotus every week again",
+   "id": "boss-roster",
+   "title": "Weekly bossing on Noctyra, Wind Archer and Shade",
+   "group": "now"
+  },
+  {
+   "id": "sacred",
+   "title": "Raise Noctyra's Sacred symbols (Cernium, Arcus, Odium dailies)",
    "group": "now"
   },
   {
    "id": "clear-will",
-   "title": "Clear Will",
+   "title": "Clear Normal Will on Noctyra",
+   "group": "next"
+  },
+  {
+   "id": "new-char",
+   "title": "Pick and level a new character for the roster",
    "group": "next"
   },
   {
@@ -58,7 +381,11 @@
  "notes": [
   {
    "date": "2026-12-17",
-   "text": "Coming back after about a year away. One main, weekly bossing, no mules."
+   "text": "Back after about a year. Roster of 4–5 characters: Noctyra, Wind Archer, Shade, plus a new character. 9–10 mules is too many."
+  },
+  {
+   "date": "2026-12-17",
+   "text": "Since last time: boss HP cut about 30% with a 20-minute limit (v.272); Normal Cygnus, Hard Hilla and Chaos Pink Bean are daily bosses now; the weekly crystal cap may be 90."
   }
  ],
  "sheet": [
@@ -527,5 +854,38 @@
     "grade": "SS"
    }
   ]
+ },
+ "roster": [
+  {
+   "name": "Noctyra",
+   "job": "Night Walker",
+   "level": 270,
+   "role": "Main"
+  },
+  {
+   "name": "Airtyra",
+   "job": "Wind Archer",
+   "level": 260,
+   "role": "Bosser"
+  },
+  {
+   "name": "Koküshibø",
+   "job": "Shade",
+   "level": 260,
+   "role": "Bosser"
+  },
+  {
+   "name": "",
+   "job": "",
+   "level": null,
+   "role": "New character (undecided)"
+  }
+ ],
+ "crystals": {
+  "perCharacter": 14,
+  "weeklyCap": null,
+  "heroicMultiplier": 5,
+  "pricesFrom": "MapleStory Wiki, Intense Power Crystal (GMS v273 table), x5 for Heroic",
+  "note": "Weekly cap is 90 or 180 depending on the source; check the Collector's counter in game."
  }
 }

@@ -4,7 +4,7 @@ import { href, type Page } from '../lib/router';
 import { useNow } from '../lib/store';
 import { Crystal, Hills, Leaf, Sky } from './art';
 
-const NAV: [Page, string][] = [['home', 'Home'], ['bosses', 'Bosses'], ['mesos', 'Mesos'], ['goals', 'Goals']];
+const NAV: [Page, string][] = [['home', 'Home'], ['character', 'Character'], ['bosses', 'Bosses'], ['mesos', 'Mesos'], ['legion', 'Legion'], ['goals', 'Goals']];
 
 const localTime = (d: Date) =>
   d.toLocaleString('en-US', { weekday: 'short', hour: 'numeric', minute: '2-digit' });

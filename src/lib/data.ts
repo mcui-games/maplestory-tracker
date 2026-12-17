@@ -1,6 +1,6 @@
 import {
   BOSS_STATUSES, GOAL_GROUPS, METRICS,
-  type Boss, type Character, type Metric, type Drop, type Goal, type Note, type Tracker, type Week,
+  type Boss, type Character, type CrystalRules, type Legion, type Metric, type RosterChar, type SheetRow, type Symbols, type Drop, type Goal, type Note, type Tracker, type Week,
 } from './types';
 
 /**
@@ -65,9 +65,53 @@ export function parseTracker(text: string): { tracker: Tracker; issues: string[]
       difficulty: str(r.difficulty, 20),
       mesos: num(r.mesos),
       status: oneOf(r.status, BOSS_STATUSES, 'later'),
+      char: str(r.char, 40),
       note: optStr(r.note, LIMITS.text),
     };
   });
+
+  const roster = list<RosterChar>(raw.roster, 'Roster', issues, (r) => {
+    const role = str(r.role, 60);
+    return role ? { name: str(r.name, 40), job: str(r.job, 40), level: num(r.level), role } : null;
+  }).slice(0, 12);
+
+  const c = isRec(raw.crystals) ? raw.crystals : {};
+  const crystals: CrystalRules = {
+    perCharacter: Math.min(num(c.perCharacter) ?? 14, 50),
+    weeklyCap: num(c.weeklyCap),
+    note: optStr(c.note, LIMITS.longText),
+  };
+
+  // Character sheet: [label, value] pairs copied from the in-game stat window.
+  const sheet: SheetRow[] = (Array.isArray(raw.sheet) ? raw.sheet.slice(0, 80) : []).flatMap((row) =>
+    Array.isArray(row) && typeof row[0] === 'string' && typeof row[1] === 'string' ? [{ label: str(row[0], 40), value: str(row[1], 40) }] : []);
+
+  const sym = isRec(raw.symbols) ? raw.symbols : {};
+  const symList = (v: unknown, max: number) => (Array.isArray(v) ? v.slice(0, 12) : []).flatMap((x) => {
+    if (!isRec(x)) return [];
+    const name = str(x.name, 40), level = num(x.level);
+    return name && level !== null ? [{ name, level: Math.min(level, max) }] : [];
+  });
+  const symbols: Symbols = { arcane: symList(sym.arcane, 20), sacred: symList(sym.sacred, 11) };
+
+  let legion: Legion | null = null;
+  if (isRec(raw.legion)) {
+    const l = raw.legion;
+    legion = {
+      rank: str(l.rank, 40), level: num(l.level), raidPower: num(l.raidPower), artifactLevel: num(l.artifactLevel),
+      coins: num(l.coins), assigned: num(l.assigned), slots: num(l.slots),
+      board: (Array.isArray(l.board) ? l.board.slice(0, 30) : []).flatMap((b) => {
+        if (!isRec(b)) return [];
+        const stat = str(b.stat, 40), points = num(b.points), max = num(b.max);
+        return stat && points !== null && max ? [{ stat, value: str(b.value, 20), points: Math.min(points, max), max }] : [];
+      }),
+      members: (Array.isArray(l.members) ? l.members.slice(0, 80) : []).flatMap((m) => {
+        if (!isRec(m)) return [];
+        const job = str(m.job, 40), level = num(m.level);
+        return job && level !== null ? [{ job, level, name: str(m.name, 40), grade: str(m.grade, 6) }] : [];
+      }),
+    };
+  }
 
   const weeks = list<Week>(raw.weeks, 'Weeks', issues, (r) => {
     const week = date(r.week);
@@ -113,5 +157,5 @@ export function parseTracker(text: string): { tracker: Tracker; issues: string[]
     return d && text ? { date: d, text } : null;
   }).sort((a, b) => b.date.localeCompare(a.date));
 
-  return { tracker: { character: character(raw.character), bosses, weeks, drops, goals, notes }, issues };
+  return { tracker: { character: character(raw.character), roster, crystals, sheet, symbols, legion, bosses, weeks, drops, goals, notes }, issues };
 }

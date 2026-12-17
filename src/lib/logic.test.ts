@@ -57,6 +57,29 @@ describe('tracker.json', () => {
   });
 });
 
+describe('crystal limits', () => {
+  const many = (char: string, n: number, value: number) =>
+    Array.from({ length: n }, (_, i) => ({ id: `${char}-${i}`, name: `Boss ${i}`, status: 'clearing', mesos: value + i, char }));
+  it('only counts each character\'s top 14', () => {
+    const { tracker } = parseTracker(JSON.stringify({ bosses: many('A', 16, 100), crystals: { perCharacter: 14 } }));
+    const v = weeklyBossValue(tracker);
+    expect(v.crystals).toBe(14);
+    // the two cheapest (100, 101) are dropped
+    expect(v.total).toBe(Array.from({ length: 14 }, (_, i) => 102 + i).reduce((a, b) => a + b, 0));
+  });
+  it('applies a confirmed account cap to the most valuable crystals', () => {
+    const { tracker } = parseTracker(JSON.stringify({ bosses: [...many('A', 3, 1000), ...many('B', 3, 10)], crystals: { perCharacter: 14, weeklyCap: 4 } }));
+    expect(weeklyBossValue(tracker).total).toBe(1000 + 1001 + 1002 + 12);
+  });
+  it('matches the real roster: 32 crystals, about 3.76B', () => {
+    const { tracker } = parseTracker(readFileSync('public/data/tracker.json', 'utf8'));
+    const v = weeklyBossValue(tracker);
+    expect(v.crystals).toBe(32);
+    expect(Math.round(v.total / 1e6)).toBe(3763);
+    expect(v.perChar.map((c) => c.char)).toEqual(['Noctyra', 'Airtyra', 'Koküshibø']);
+  });
+});
+
 describe('derived numbers', () => {
   const { tracker } = parseTracker(JSON.stringify({
     character: { name: 'NW', level: 270, combatPower: 40e6 },

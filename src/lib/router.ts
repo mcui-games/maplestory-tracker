@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 
-export const PAGES = ['home', 'bosses', 'mesos', 'goals'] as const;
+export const PAGES = ['home', 'character', 'bosses', 'mesos', 'legion', 'goals'] as const;
 export type Page = (typeof PAGES)[number];
 
 export function parseHash(hash: string): Page {
