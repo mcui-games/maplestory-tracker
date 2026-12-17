@@ -1,0 +1,26 @@
+{
+  "character": {
+    "name": "Night Walker",
+    "job": "Night Walker",
+    "world": "Heroic",
+    "level": 270,
+    "expPercent": null,
+    "combatPower": 40000000,
+    "legionLevel": null,
+    "asOf": null
+  },
+  "bosses": [
+    { "id": "lotus-normal", "name": "Lotus", "difficulty": "Normal", "mesos": null, "status": "clearing" },
+    { "id": "will", "name": "Will", "difficulty": "", "mesos": null, "status": "next", "note": "Couldn't clear it last time" }
+  ],
+  "weeks": [],
+  "drops": [],
+  "goals": [
+    { "id": "lotus-weekly", "title": "Clear Normal Lotus every week again", "group": "now" },
+    { "id": "clear-will", "title": "Clear Will", "group": "next" },
+    { "id": "first-pitched", "title": "First pitched boss item", "group": "later" }
+  ],
+  "notes": [
+    { "date": "2026-12-17", "text": "Coming back after about a year away. One main, weekly bossing, no mules." }
+  ]
+}
